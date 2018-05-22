@@ -21,5 +21,23 @@ The updating function for the theta array is:
 
 Three python codes were written, the gradient descent solution [here](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/gradSol.py)
 , the normal method solution [here](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/normSol.py)
-, and 
+, and the 3D plotting code [here](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/3DdataPlotter.py)
+.
 
+## Results
+
+### Gradient descent for different alpha values
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/ex3_Results/plot%20gradient%20ex.png)
+
+The alpha values are listed in the legend. Note that the data was already normalized, so the results here may not be the same found by others. Since alpha of 0.7 ran off the plot, I re-plotted the results with log on the y-axis.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/ex3_Results/log%20plot%20gradient%20ex.png)
+
+### 3D plot of results
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/ex3_Results/3Dplot%20bestfit%201.png)
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX3/ex3_Results/3Dplot%20betstfit%202.png)
+
+The 3D plots were constructed with the best theta value, found using the normal method. Note that the data is normalized.
