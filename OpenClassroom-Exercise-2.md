@@ -10,7 +10,7 @@ We use a linear hypothesis with one parameter (y = theta_0 + theta_1 * x):
 
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex2/img6.png)
 
-The fitness score is: 
+The cost function is: 
 
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex2/img19.png) 
 
