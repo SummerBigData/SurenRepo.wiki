@@ -24,3 +24,20 @@ Where the Gradient and Hessian are defined as:
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img10.png)
 
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex4/img11.png)
+
+Only one code was written [here](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX4/newtonSol.py)
+.
+
+## Results
+
+### The 50% boundary calculated using Newton's method
+
+Each data point is shown, with red circles being admitted students and blue circles being not admitted. The green  line is the 50% decision boundary, calculated by setting the new hypothesis function equal to zero and plugging in the solved theta values for a function f(x1) = x2.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX4/NewtonLine.png)
+
+### Newton's method performance versus number of iterations
+
+We plot the cost function above versus the number of generations. It is important to note that the initial theta vector that was plugged into the loop was [0,0,0]. Variations of this that were farther from the ideal solution took more generations to converge. Still, this method converged much faster than previous methods. In this case, about 4 iterations.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/OpenClassroom.ML.EX4/NewtonPerf.png)
