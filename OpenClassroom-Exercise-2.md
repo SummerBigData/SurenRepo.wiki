@@ -6,7 +6,7 @@ The accompanying github folder for this exercise can be found [here](https://git
 
 The goal of this exercise is to predict the height of a person given their age. We are provided data points and we use linear regression to fit a line to the data. We use gradient descent and update the fit after each iteration. We plotted the results for 0, 1, 10, 50, 200, and 500 iterations. We also plotted the cost function J(theta) versus theta_0 and theta_1 and attempt to plot gradient descent's progress down to the minimum of the surface.
 
-We use a linear hypothesis with one parameter:
+We use a linear hypothesis with one parameter (y = theta_0 + theta_1 * x):
 
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex2/img6.png)
 
