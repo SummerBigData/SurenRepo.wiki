@@ -45,4 +45,14 @@ By using plt.imshow, we created these stitched images of numbers. Each row is th
 
 ### Regularized Linear Regression
 
-By applying regularized linear regression with differing lambda values, 
+By applying regularized linear regression with differing lambda values, we constructed a bar graph showing the percent accuracy over the training set per number, for each lambda value. Note that all 5,000 numbers were used to calculate the best theta matrix and the same 5,000 numbers were used for testing.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/coursera%20ex.3.png)
+
+Since the same numbers were used for testing, lower lambda values performed better, as expected. It is advantageous for the code to memorize the training samples, so it did if it was not penalized with a high lambda value.
+
+### Applying the Neural Network
+
+For this goal, we were given the two theta matrices for a neural network with three layers. The first layer has 400 + 1 elements, the second has 25 + 1 elements, and the third has 10 elements. We simply had to run the x array with the first theta matrix in the hypothesis function, and feed the output with the second theta matrix into another hypothesis function. The result was a 10 x 5000 matrix that was indexed into a 5000 array. These results were tabulated into the result shown here.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/coursera%20ex.3b.png)
