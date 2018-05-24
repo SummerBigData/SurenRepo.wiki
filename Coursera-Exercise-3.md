@@ -56,3 +56,7 @@ Since the same numbers were used for testing, lower lambda values performed bett
 For this goal, we were given the two theta matrices for a neural network with three layers. The first layer has 400 + 1 elements, the second has 25 + 1 elements, and the third has 10 elements. We simply had to run the x array with the first theta matrix in the hypothesis function, and feed the output with the second theta matrix into another hypothesis function. The result was a 10 x 5000 matrix that was indexed into a 5000 array. These results were tabulated into the result shown here.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/coursera%20ex.3b.png)
+
+I also took a picture of the hidden layer for the same numbers 0-9 in the first picture above (the first instance of each number in the dataset). Since the hidden layer for any single handwriting is a vector with length 25, I could roll it up into a 5 x 5 picture, and stitch them together with the same process as above.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/hiddenLayer.png)
