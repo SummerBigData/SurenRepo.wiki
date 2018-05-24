@@ -18,8 +18,19 @@ The gradient of the cost function is:
 
 ![](http://openclassroom.stanford.edu/MainFolder/courses/MachineLearning/exercises/ex5/img37.png)
 
-Instead of calculating the hessian and gradient of the cost function, we use a minimizing function from scipy:
+Instead of calculating the hessian and using gradient descent to approach the minimum, we use a minimizing function from scipy:
 
-`minTheta = minimize(fun=RegJCost,x0= thetaGuess, method='CG', jac=RegGradJ,args=(xArr,yArr,lamb) )`
+`result = minimize(fun=RegJCost,x0= thetaGuess, method='CG', jac=RegGradJ,args=(xArr,yArr,lamb) )`
 
-Here, RegJCost is the cost function, thetaGuess is a vector of zeros,and the jacobian in the gradient of the cost function.
+`minTheta = result.x`
+
+Here, RegJCost is the cost function, thetaGuess is a vector of zeros,and the jacobian is the gradient of the cost function.
+
+### Four python codes were written
+Converting .mat files to .csv (discontinued after the numGrapher code) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/dataConverter.py)
+
+Plotting images from the data file (ten at a time, stitched together) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/numGrapher.py)
+
+Applying regularized linear regression and calculating results [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/LogReg.py)
+
+Applying the provided theta values into a neural network and calculating results [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/neuralNet.py)
