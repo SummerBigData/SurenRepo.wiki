@@ -60,3 +60,7 @@ For this goal, we were given the two theta matrices for a neural network with th
 I also took a picture of the hidden layer for the same numbers 0-9 in the first picture above (the first instance of each number in the dataset). Since the hidden layer for any single handwriting is a vector with length 25, I could roll it up into a 5 x 5 picture, and stitch them together with the same process as above.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/hiddenLayer.png)
+
+To see this better, I added spaces and included the first 10 instances of each number in the data.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/Bignumb.png)
