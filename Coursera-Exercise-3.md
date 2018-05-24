@@ -39,8 +39,10 @@ Applying the provided theta values into a neural network and calculating results
 
 ### Viewing the handwriting data as pictures
 
-By using plt.imshow, we created these stitched images of numbers. Each row is the first, second, and third instance respectively of the numbers in the data.
+By using plt.imshow, we created these stitched images of numbers. Each row is the first, second, and third instance, respectively, of the numbers in the data.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/numbersFromData.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/numFromDataAll.png)
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/numFromData1.png)
+### Regularized Linear Regression
+
+By applying regularized linear regression with differing lambda values, 
