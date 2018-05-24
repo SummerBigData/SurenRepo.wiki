@@ -34,3 +34,13 @@ Plotting images from the data file (ten at a time, stitched together) [here](htt
 Applying regularized linear regression and calculating results [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/LogReg.py)
 
 Applying the provided theta values into a neural network and calculating results [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/neuralNet.py)
+
+## Results
+
+### Viewing the handwriting data as pictures
+
+By using plt.imshow, we created these stitched images of numbers. Each row is the first, second, and third instance respectively of the numbers in the data.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/numbersFromData.png)
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/numFromData1.png)
