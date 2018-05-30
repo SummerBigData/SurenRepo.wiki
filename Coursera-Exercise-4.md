@@ -29,8 +29,29 @@ Testing the neural network (outputs probabilities and hidden layer picture) [her
 
 ## Results
 
+### Percent Correct for different Tolerances
+
+You might have noticed the new tol input used for the minimize function. This allows us to find minimums within a certain tolerance. In this case, running the code without any tolerances will take over an hour, and isn't necessary for such a small dataset. By strategically choosing a tolerance value, we can expedite the code without affecting the performance of the neural network. To see the effects of different tolerances, the following bar plot was made.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/CourseraEX4tol.png)
+
+A few interesting things happened here. As expected, lower tolerances ran much faster, with 10e-2 taking just 26 seconds on my laptop. The 10e-2 tolerance actually guessed the same guess for all numbers, and did this (or something very close) on every run! So it nailed one of the numbers, but did horrible on the rest. The 10e-3 tolerance did about as well as the log linear regression of exercise 3, with an average in the high 80's. The 10e-4 tolerance did quite well here, with an average in the 96%. When trained and tested on the same 5000 individuals, the 10e-4 tolerance actually performed around 99.7%! 
 
 ### Hidden Layer 
+
+To view the hidden layer, I forward propagated to just the second layer, rolled the vector into a 5x5 matrix, and displayed it. Since the data was randomly organized and it would take a lot of effort to make the same organized plot as before, these pictures are just 100 random handwritings out of the 500 total used for testing.
+
+This first image is the trained on 4500 with a tolerance of 10e-2, tested on 500.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500tol-2HL.png)
+
+We can see that all individuals are very blurry and random looking here. By bumping up the tolerance, we can see an improvement in the hidden layer. These are trained on 4500 with a tolerance of 10e-3, tested on 500.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500tol-3HL.png)
+
+Still not quite there. However, the individuals do seem to follow patterns here. The final set are trained on 4500 with a tolerance of 10e-4, tested on 500.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500-4HL.png)
 
 
 
