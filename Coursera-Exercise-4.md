@@ -30,5 +30,7 @@ Testing the neural network (outputs probabilities and hidden layer picture) [her
 ## Results
 
 
+### Hidden Layer 
+
 
 
