@@ -63,4 +63,4 @@ I also took a picture of the hidden layer for the same numbers 0-9 in the first 
 
 To see this better, I added spaces and included the first 10 instances of each number in the data. We can really see the similarities between the different instances of the same number.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX3/Results/Bignumb.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/RevPropAll.png)
