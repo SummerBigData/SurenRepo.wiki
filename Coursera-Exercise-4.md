@@ -76,3 +76,12 @@ By doing this process, the code generates three pictures. The left 5x5 picture i
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/RevPropAll.png)
 
 As we can see, the numbers look weird! We did normalize each picture before displaying, so that the white background remained the lowest value in the picture matrix and remained white in the picture. Note that the hidden layer in reverse propagation and forward propagation do look very similar. While these numbers may look strange here, after forward propagating, we did get high probabilities that the number was in fact what was inputted.
+
+Here is the confusion matrix for the probabilities after forward propagating:
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/ConfusionMatrix.png)
+
+The y axis is the actual number that was reverse and forward propagated, and the x axis is what number the code thought it was. The color refers to the percent the code gave to each guess. I also made a bar plot along the diagonal to show what probability each number was given to be the correct number, as opposed to all other numbers.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/MaxRevBarPlot.png)
+
