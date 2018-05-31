@@ -51,9 +51,12 @@ We can see that all individuals are very blurry and random looking here. By bump
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500tol-3HL.png)
 
-Still not quite there. However, the individuals do seem to follow patterns here. The final set are trained on 4500 with a tolerance of 10e-4, tested on 500.
+Still not quite there. However, the individuals do seem to follow patterns here. The third set are trained on 4500 with a tolerance of 10e-4, tested on 500.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500-4HL.png)
 
+The last set are trained without a tolerance inputted.
 
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500-0HL.png)
 
+As we can see, there are very distinguishing features here, and the images can easily be classified into groups (this is the job of theta2).
