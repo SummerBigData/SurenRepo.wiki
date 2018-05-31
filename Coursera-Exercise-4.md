@@ -6,7 +6,9 @@ The accompanying github folder can be found [here](https://github.com/SummerBigD
 
 The goal of this exercise is to identify handwritten numbers using trained neural networks. We are given 5,000 handwritten numbers, 500 zeros, 500 ones, etc. Each number holds information equivalent to a 20 x 20 greyscale picture.
 
-We use a three layer neural network FIX
+We use a three layer neural network. The pictures are each stored as a 400 length array. Together, all training pictures make up the input layer. By adding a bias vector and forward propagating through theta1 (dimensions 25 x 401), we get a hidden layer where each picture is stored as a 25 length array. We add another bias vector and forward propagate through theta2 (dimensions 10 x 26) to reach the final layer, the output layer. Here, the images are boiled down to a 10 length vector, where the index of the element with the highest number corresponds to the number the neural network predicts for the picture.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/NeuralNet%20graphic.png)
 
 We use a logistic hypothesis for each layer, containing a linear hypothesis.
 
