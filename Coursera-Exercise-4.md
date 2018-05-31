@@ -31,11 +31,11 @@ Testing the neural network (outputs probabilities and hidden layer picture) [her
 
 ### Percent Correct for different Tolerances
 
-You might have noticed the new tol input used for the minimize function. This allows us to find minimums within a certain tolerance. In this case, running the code without any tolerances will take over an hour, and isn't necessary for such a small dataset. By strategically choosing a tolerance value, we can expedite the code without affecting the performance of the neural network. To see the effects of different tolerances, the following bar plot was made.
+You might have noticed the new tol input used for the minimize function. This allows us to find minimums within a certain tolerance. In this case, running the code without any tolerances will take unnecessarily longer and isn't necessary for such a small dataset. By strategically choosing a tolerance value, we can expedite the code without affecting the performance of the neural network. To see the effects of different tolerances, the following bar plot was made.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/CourseraEX4tol.png)
 
-A few interesting things happened here. As expected, lower tolerances ran much faster, with 10e-2 taking just 26 seconds on my laptop. The 10e-2 tolerance actually guessed the same guess for all numbers, and did this (or something very close) on every run! So it nailed one of the numbers, but did horrible on the rest. The 10e-3 tolerance did about as well as the log linear regression of exercise 3, with an average in the high 80's. The 10e-4 tolerance did quite well here, with an average in the 96%. When trained and tested on the same 5000 individuals, the 10e-4 tolerance actually performed around 99.7%! 
+A few interesting things happened here. As expected, higher tolerances ran much faster, with 10e-2 taking just 26 seconds on my laptop. The 10e-2 tolerance actually guessed the same guess for all numbers, and did this (or something very close) on every run! So it nailed one of the numbers, but did horrible on the rest. The 10e-3 tolerance did about as well as the log linear regression of exercise 3, with an average in the high 80's. The 10e-4 tolerance did quite well here, with an average in the 96%. We see no real difference between the 10e-4 and no tolerance test, which tells us that we have done a god enough job modelling the data with 10e-4. When trained and tested on the same 5000 individuals, the zero tolerance actually performed around 99.7%! 
 
 ### Hidden Layer 
 
