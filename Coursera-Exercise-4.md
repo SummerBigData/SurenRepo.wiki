@@ -23,13 +23,15 @@ bestThetas = res.x`
 
 Here, RegJCost is the cost function, thetaAll is a vector of randomized theta values, and BackProp is the gradient of the cost function. Note that the inputs and outputs of RegJCost and BackProp are very long vectors, not matrices. ThetaAll is made by linearizing theta1 and theta2 and combining them. This is done so that the minimize function can adjust all theta values in both matrices at once.
 
-### Three python codes were written
+### Four python codes were written
 
 Training the neural network on the dataset (outputs the best theta values) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTrainer.py).
 
 Testing the neural network (outputs probabilities and hidden layer picture) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTester.py).
 
 Calculating the "Best Inputs" for a given value by reverse and forward propagating [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/HLtesting.py).
+
+Generating the Confusion Matrix and Bar plot with data from the code above [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/ConfusionMat.py).
 
 ## Results
 
