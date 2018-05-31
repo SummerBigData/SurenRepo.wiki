@@ -75,4 +75,4 @@ By doing this process, the code generates three pictures. The left 5x5 picture i
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/RevPropAll.png)
 
-As we can see
+As we can see, the numbers look weird! We did normalize each picture before displaying, so that the white background remained the lowest value in the picture matrix and remained white in the picture. Note that the hidden layer in reverse propagation and forward propagation do look very similar. While these numbers may look strange here, after forward propagating, we did get high probabilities that the number was in fact what was inputted.
