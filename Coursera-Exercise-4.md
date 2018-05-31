@@ -62,4 +62,3 @@ The last set are trained without a tolerance inputted.
 As we can see, there are very distinguishing features here, and the images can easily be classified into groups (this is the job of theta2).
 
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/RevProp0.png)
