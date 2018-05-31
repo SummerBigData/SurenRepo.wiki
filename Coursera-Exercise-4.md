@@ -23,11 +23,13 @@ bestThetas = res.x`
 
 Here, RegJCost is the cost function, thetaAll is a vector of randomized theta values, and BackProp is the gradient of the cost function. Note that the inputs and outputs of RegJCost and BackProp are very long vectors, not matrices. ThetaAll is made by linearizing theta1 and theta2 and combining them. This is done so that the minimize function can adjust all theta values in both matrices at once.
 
-### Two python codes were written
+### Three python codes were written
 
 Training the neural network on the dataset (outputs the best theta values) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTrainer.py).
 
 Testing the neural network (outputs probabilities and hidden layer picture) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTester.py).
+
+Calculating the "Best Inputs" for a given value by reverse and forward propagating [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/HLtesting.py).
 
 ## Results
 
@@ -61,4 +63,16 @@ The last set are trained without a tolerance inputted.
 
 As we can see, there are very distinguishing features here, and the images can easily be classified into groups (this is the job of theta2).
 
+### "Perfect Inputs"
 
+Once we have the theta matrices, we can experiment with all kinds of things. One of these things is "What is the ideal input for a given output?". So, we take the final layer as the input and "reverse propagate" to the initial layer. 
+
+To do this, we write a RevProp function that takes the a^(L+1) vector and the theta matrix to output the a^(L) vector. The math of reverse propagating has us first take an inverse sigmoid on a^(L+1), calculating the inverse theta matrix, and multiplying them together. Since the theta matrices are not square, we are using `np.linalg.pinv` which gives us an approximate inverse matrix. To prime these layers for the inverse sigmoid, we need to keep their values in the set (0, 1), so we make a Normalize function to apply before reverse propagating.
+
+We also forward propagate after reverse propagating to calculate the probabilities that the code can guess the reverse propagated number correctly. We are basically undoing RevProp and hoping to recover the output layer
+
+By doing this process, the code generates three pictures. The left 5x5 picture is the hidden layer calculated in the reverse prop stage, the middle 20 x 20 picture is the input layer (the "Ideal Input"), and the right 5x5 picture is the hidden layer calculated again in the forward prop stage.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/RevPropAll.png)
+
+As we can see
