@@ -23,7 +23,7 @@ bestThetas = res.x`
 
 Here, RegJCost is the cost function, thetaAll is a vector of randomized theta values, and BackProp is the gradient of the cost function. Note that the inputs and outputs of RegJCost and BackProp are very long vectors, not matrices. ThetaAll is made by linearizing theta1 and theta2 and combining them. This is done so that the minimize function can adjust all theta values in both matrices at once.
 
-### Four python codes were written
+### Six python codes were written
 
 Training the neural network on the dataset (outputs the best theta values) [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTrainer.py).
 
@@ -32,6 +32,10 @@ Testing the neural network (outputs probabilities and hidden layer picture) [her
 Calculating the "Best Inputs" for a given value by reverse and forward propagating [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/HLtesting.py).
 
 Generating the Confusion Matrix and Bar plot with data from the code above [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/ConfusionMat.py).
+
+Training the neural network on the MNIST dataset [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTrainerMNIST.py).
+
+Testing the neural network on the MNIST dataset [here](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/neuTesterMNIST.py).
 
 ## Results
 
@@ -86,4 +90,10 @@ Here is the confusion matrix for the probabilities after forward propagating:
 The y axis is the actual number that was reverse and forward propagated, and the x axis is what number the code thought it was. The color refers to the percent the code gave to each guess. I also made a bar plot along the diagonal to show what probability each number was given to be the correct number, as opposed to all other numbers.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/MaxRevBarPlot.png)
+
+### MNIST Data
+
+We now move on to the 60,000 handwritings in the MNIST dataset. These files are 28 x 28, so the input layer is now a length 784 array instead of a length 400 array. To attempt to adjust to this, we increase the hidden layer size to a 36 length array instead of 25. Here is a sample of the dataset:
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/MNISTnumbers.png)
 
