@@ -107,9 +107,18 @@ There was one more thing to try here. Instead of using the output layer from one
 
 While the zero looks quite good here, the rest of the numbers look no better. The probabilities are on the whole about the same as they came in, however some are wildly better or worse.
 
-### MNIST Data
+## MNIST Data
 
 We now move on to the 60,000 handwritings in the MNIST dataset. These files are 28 x 28, so the input layer is now a length 784 array instead of a length 400 array. To attempt to adjust to this, we increase the hidden layer size to a 36 length array instead of 25. Here is a sample of the dataset:
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/MNISTnumbers.png)
 
+### Data Size
+
+The first and most obvious thing to do is to see how neural networks trained with different amounts of data perform. To preface this rather poor dataset, when I was setting the tolerance, I though that 10e-3 was 10^-3. So I let tol=10e-3 and got this data where tol was actually 10^-2! I fixed this for future datasets, but this is why the probabilities are especially bad.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/dataSizesT-2.png)
+
+### Aligning Numbers
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Aligning%20Numbers/AligNumbAll.png)
