@@ -49,5 +49,18 @@ Training the Sparse AutoEncoder network on the dataset (outputs the best WAll va
 
 Testing the WAll values as well as creating and saving pictures of the layers and of the activations of the middle layer () [here](https://github.com/SummerBigData/SurenRepo/blob/master/SparseAutoEnc/sparAETester.py).
 
-
 ## Results
+
+The network is trained and tested on the same 10k dataset for all of these runs. The dataset was randomly generated in the beginning from the 10 pictures. We test the WAll values for different values of lambda. Note, I added m on the denominator of the cost and backprop functions, so my lambdas are not the same as others. 
+
+We calculate the hidden layer and output layer for each image using these WAll values and the dataset. We also use the WAll values to calculate the activations for each node in the hidden layer using the below equation (shamelessly stolen from Matt's github):
+
+![](https://github.com/SummerBigData/MattRepo/blob/master/StanfordSparseAutoencoder/images/maxactivationeqsmallerer.png)
+
+Finally, we want to quantify how well the output layer matches the input layer, so we calculate an average error for each pixel. For each normalized [0,1] element in the 64 input (a1) and output (a3) arrays, this is calculated:
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SparseAutoEnc/ErrEquationBetter.png)
+
+I plotted/displayed all of this information in the plot below:
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SparseAutoEnc/results/a123HLAll.png)
