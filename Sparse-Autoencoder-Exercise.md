@@ -47,7 +47,7 @@ Generating 10k random images from the IMAGES.mat file (used by sparAE.py, below)
 
 Training the Sparse AutoEncoder network on the dataset (outputs the best WAll value) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SparseAutoEnc/sparAE.py).
 
-Testing the WAll values as well as creating and saving pictures of the layers and of the activations of the middle layer () [here](https://github.com/SummerBigData/SurenRepo/blob/master/SparseAutoEnc/sparAETester.py).
+Testing the WAll values as well as creating and saving pictures of the layers and of the activations of the middle layer [here](https://github.com/SummerBigData/SurenRepo/blob/master/SparseAutoEnc/sparAETester.py).
 
 ## Results
 
