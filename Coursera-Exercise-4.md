@@ -53,19 +53,19 @@ To view the hidden layer, I forward propagated to just the second layer, rolled 
 
 This first image is the trained on 4500 with a tolerance of 10e-2, tested on 500.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500tol-2HL.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Hidden%20Layer/train4500test500tol-2HL.png)
 
 We can see that all individuals are very blurry and random looking here. By bumping up the tolerance, we can see an improvement in the hidden layer. These are trained on 4500 with a tolerance of 10e-3, tested on 500.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500tol-3HL.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Hidden%20Layer/train4500test500tol-3HL.png)
 
 Still not quite there. However, the individuals do seem to follow patterns here. The third set are trained on 4500 with a tolerance of 10e-4, tested on 500.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500-4HL.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Hidden%20Layer/train4500test500-4HL.png)
 
 The last set are trained without a tolerance inputted.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/train4500test500-0HL.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Hidden%20Layer/train4500test500-0HL.png)
 
 As we can see, there are very distinguishing features here, and the images can easily be classified into groups (this is the job of theta2).
 
@@ -79,17 +79,17 @@ We also forward propagate after reverse propagating to calculate the probabiliti
 
 By doing this process, the code generates three pictures. The left 5x5 picture is the hidden layer calculated in the reverse prop stage, the middle 20 x 20 picture is the input layer (the "Ideal Input"), and the right 5x5 picture is the hidden layer calculated again in the forward prop stage.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/RevPropAll.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Reverse%20Prop%20Ideal/RevPropAll.png)
 
 As we can see, the numbers look weird! We did normalize each picture before displaying, so that the white background remained the lowest value in the picture matrix and remained white in the picture. Note that the hidden layer in reverse propagation and forward propagation do look very similar. While these numbers may look strange here, after forward propagating, we did get high probabilities that the number was in fact what was inputted.
 
 Here is the confusion matrix for the probabilities after forward propagating:
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/ConfusionMatrix.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Reverse%20Prop%20Ideal/ConfusionMatrix.png)
 
 The y axis is the actual number that was reverse and forward propagated, and the x axis is what number the code thought it was. The color refers to the percent the code gave to each guess. I also made a bar plot along the diagonal to show what probability each number was given to be the correct number, as opposed to all other numbers.
 
-![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/MaxRevBarPlot.png)
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Reverse%20Prop%20Ideal/MaxRevBarPlot.png)
 
 ### MNIST Data
 
