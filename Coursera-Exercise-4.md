@@ -119,6 +119,22 @@ The first and most obvious thing to do is to see how neural networks trained wit
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/dataSizesT-2.png)
 
-### Aligning Numbers
+However scattered, we do see that more data helps, on average.
+
+### Aligning Numbers (called normImg in the code)
+
+At this point, I saw that Sam wrote code that takes a handwritten input and guesses which number it is. This was very exciting, but it's accuracy was pretty poor. We realized that it was due to writing the numbers off center. So I got to thinking that maybe if I center and align the images vertically, the neural network would do a much better job of guessing the digits. 
+
+To write the centering code, I simply averaged the image horizontally and vertically to get two vectors. This records the density of pixels in the vertical and horizontal directions. By finding the average pixel position of each vector (an average of the indices [1,28], weighted by the pixel density), this gave me two numbers that told me where the horizontal and vertical center of the drawing really is. By rounding this into an integer number and iterating through the dataset, I quickly realized that only THREE of the 60,000 images were off center! Because of this, I deleted the centering part of my aligning code, as it clearly wouldn't help.
+
+To write the aligning code, I found the average pixel position of each row of the image (again, an average of the indices, weighted by the pixel density). These formed a set of dots that run down the image and represent the center of each row. By fitting these dots to a straight line using numpy.polynomial's polyfit, I got the slope. With the slope and some trigonometry, I could easily calculate the rotation required to get the straight line to be vertical. I used scipy.ndimage's rotate function to rotate and trim the matrix to preserve the dimensions.
+
+In these images, I am showing the original image rotated 90 degrees counterclockwise to replicate what the code is trying to fit. The green line shows the average pixel location of each vertical column in the rotated image. The -1 values on the left and right are done wherever the pixels there have no center, since those columns are all zeros (whitespace) in the image. The red line is a line of best fit, only fitting wherever the average pixel location is above 0. We see the straightening the image (still rotated 90 degrees) on the far right.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Aligning%20Numbers/AligNumbAll.png)
+
+By using this method, we can now adjust the training and testing in four ways. First, do no alignment to the data before training or testing. This is exactly the way it is usually done. I called this "None". Second, we can train normally with unaligned images but test with images that have been aligned, which i call "Norm(test)". Third, we can use this alignment method on all of the training samples before they go into the neural network, but test the weights with unaligned test images. I call this "Norm(data)". Finally, we can test and train on aligned images, called "Norm(data, test)".
+
+These four methods were tested on 30k data samples, with differing lambdas from 0.01 to 20. The tolerance was left at 1e-4 for all tests.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Aligning%20Numbers/PerCorrVsLambforDiffNorms.png)
