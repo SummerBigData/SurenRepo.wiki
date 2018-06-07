@@ -138,3 +138,5 @@ By using this method, we can now adjust the training and testing in four ways. F
 These four methods were tested on 30k data samples, with differing lambdas from 0.01 to 20. The tolerance was left at 1e-4 for all tests.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Aligning%20Numbers/PerCorrVsLambforDiffNorms.png)
+
+As we can see, the unaltered tests consistently performed the best, except for the lambda = 10 trial, where they did worse for some reason. The dataset where both the training and testing set were normalized did the worst except for Lambda = 10.
