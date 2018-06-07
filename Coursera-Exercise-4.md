@@ -69,7 +69,7 @@ The last set are trained without a tolerance inputted.
 
 As we can see, there are very distinguishing features here, and the images can easily be classified into groups (this is the job of theta2).
 
-### "Perfect Inputs"
+### "Perfect" Inputs
 
 Once we have the theta matrices, we can experiment with all kinds of things. One of these things is "What is the ideal input for a given output?". So, we take the final layer as the input and "reverse propagate" to the initial layer. 
 
@@ -90,6 +90,22 @@ Here is the confusion matrix for the probabilities after forward propagating:
 The y axis is the actual number that was reverse and forward propagated, and the x axis is what number the code thought it was. The color refers to the percent the code gave to each guess. I also made a bar plot along the diagonal to show what probability each number was given to be the correct number, as opposed to all other numbers.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Reverse%20Prop%20Ideal/MaxRevBarPlot.png)
+
+### "Real" Inputs
+
+A suggestion made after presenting the above material was to change the inputs I used for my reverse propagation code. In the "Perfect" Inputs section, I used 0.999 for the number of interest and 0.001 for the remaining numbers. The suggestion was that what I did showed what the number of interest looked like, but also what the remaining numbers DON'T look like. A natural 2 should have a higher-than-average probability of 7-ness too, which I didn't account for. Here, I printed sections of the output layer from my neuTester.py code, using a set of theta matrices with high accuracy. I picked out one example for the numbers 4, 5, 7, and 9 and used these "real" inputs in my HLtesting.py code. The goal was to see if real inputs yielded numbers that look more normal.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Reverse%20Prop%20Real/RevPropRealAll.png)
+
+We display the actual number on the left, the hidden layer during reverse propagation as the left image, the input layer after reverse propagating in the middle, and the middle layer during forward propagation. To show how well the code still sees the number as what it is, I put the output layer element corresponding to the number from the neuTester.py code on the second from left column, and the output layer element corresponding to the number after reverse and forward propagating on the far right column. We can see that while the 5 looks decent, the rest look pretty bad. The probabilities remain high, however, which gives validation to our method.
+
+### Averaged "Real" Inputs
+
+There was one more thing to try here. Instead of using the output layer from one instance of the number, why not average all instances of the number into one output layer and reverse propagate that?
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/Coursera.EX4/results/Reverse%20Prop%20Avg/RevPropReAvgAll.png)
+
+While the zero looks quite good here, the rest of the numbers look no better. The probabilities are on the whole about the same as they came in, however some are wildly better or worse.
 
 ### MNIST Data
 
