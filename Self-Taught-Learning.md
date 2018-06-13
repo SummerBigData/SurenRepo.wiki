@@ -33,3 +33,11 @@ Testing the autoencoder, outputting the activations of W1, etc. [here](https://g
 Calculating the best W2 and b2 values (the softmax neural network) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlSOFT.py).
 
 Testing the softmax neural network (testing the whole thing, basically) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlSOFTTester.py).
+
+## Results
+
+# Autoencoder Results
+
+# Softmax Neural Network Results
+
+By picking an Autoencoder trial of Lambda = 10, Beta = 0.5 I plotted the percent correct for each lambda value, for each number
