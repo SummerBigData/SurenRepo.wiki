@@ -26,14 +26,10 @@ And the gradient to be:
 
 Generating the truncated data sets (0-4, 5-9, or 0-9) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/dataPrep.py).
 
-Calculating the best W1 and b1 values (the autoencoder) [here]
-(https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlAE.py).
+Calculating the best W1 and b1 values (the autoencoder) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlAE.py).
 
-Testing the autoencoder, outputting the activations of W1, etc. [here]
-(https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlAETester.py).
+Testing the autoencoder, outputting the activations of W1, etc. [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlAETester.py).
 
-Calculating the best W2 and b2 values (the softmax neural network) [here]
-(https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlSOFT.py).
+Calculating the best W2 and b2 values (the softmax neural network) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlSOFT.py).
 
-Testing the softmax neural network (testing the whole thing, basically) [here]
-(https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlSOFTTester.py).
+Testing the softmax neural network (testing the whole thing, basically) [here](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/stlSOFTTester.py).
