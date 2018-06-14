@@ -36,8 +36,8 @@ Testing the softmax neural network (testing the whole thing, basically) [here](h
 
 ## Results
 
-# Autoencoder Results
+### Autoencoder Results
 
-# Softmax Neural Network Results
+### Softmax Neural Network Results
 
 By picking an Autoencoder trial of Lambda = 10, Beta = 0.5 I plotted the percent correct for each lambda value, for each number
