@@ -4,9 +4,9 @@ The accompanying github folder can be found [here](https://github.com/SummerBigD
 
 ## Overview
 
-The goal of this exercise is to use an auto-encoder with a softmax neural network to classify the MNIST dataset. The auto-encoder is to learn the features of numbers by training on JUST the 5-9 values in the full dataset. Now, the neural network taps into these learned features and trains on the first half of the 0-4 data, only learning one theta matrix. Finally, the network is tested on the second half of the 0-4 data.
+The goal of this exercise is to use an auto-encoder with a softmax neural network to classify the MNIST dataset. The auto-encoder is to learn the features of numbers by training on JUST the 5-9 values in the full dataset. Now, the neural network taps into these learned features and trains on the first half of the 0-4 data, only learning one theta matrix. Finally, the network is tested on the second half of the 0-4 data. By never teaching the autoencoder the digits the user acutally wants to learn, it can only learn the general features of numbers. Therefore, if this works, it is a proof of concept that if there is limited training data, a network can be taught more general data without labels first, and then be taught the limited training data to best maximize performance.
 
-## insert picture of network
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/NetworkLayout.png)
 
 The pictures are 28 x 28, so length 784. To better learn the features in the numbers, the hidden layer has length 200 (fairly large) and the output layer is again 10. We use the regular autoencoder math for the AE, but use a softmax final layer in the neural network.
 
@@ -36,8 +36,28 @@ Testing the softmax neural network (testing the whole thing, basically) [here](h
 
 ## Results
 
-### Autoencoder Results
+### Auto-encoder Results
+
+Once the AutoEncoder was working, I decided to explore the parameter space. I fixed beta at 3 and explored different lambdas. I also fixed lambda at 10 and explored different betas. After each run, I also calculated the average seperation with the same equation as before. I am testing the AutoEncoder with the same data used for training, the MNIST dataset with only numbers 5-9. This info is presented in the plots below:
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/results/m29404All.png)
+
+As we can see, if the goal was to reproduce the dataset, there is definitely a best value of lambda, at 0.1. However, since the goal was to get the best hidden layer images, I chose Lambda = 10 to explore the beta values with. I decided that Lambda = 10 and Beta = 0.5 was the best for the softmax neural network.
 
 ### Softmax Neural Network Results
 
-By picking an Autoencoder trial of Lambda = 10, Beta = 0.5 I plotted the percent correct for each lambda value, for each number
+Now that the best autoencoder W1 and b1 values were chosen, I could begin to train the neural network on the 0-4 digits. There was one free parameter lambda to choose to find the best scoring network. I call this parameter lambda2 and the lambda in the AutoEncoder lambda1.
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/results/tableau04L1.png)
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/results/Tableau09L1L2plot.png)
+
+For some reason, even though the test and training set were seperate, the best performing network had a lambda2 value as close to zero as possible.
+
+### Fun with the Hidden Layer
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/results/Activ10000Tol-4Lamb50.0beta0.5.png)
+
+### Ideal Number??
+
+![](https://github.com/SummerBigData/SurenRepo/blob/master/SelfTaughtLearning/results/IdealNumb.png)
