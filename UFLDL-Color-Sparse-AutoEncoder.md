@@ -21,7 +21,7 @@ Implementing the color sparse autoencoder, outputs the best W and b vlaues [here
 
 Testing the best W and b values, including plotting the activations [here](https://github.com/SummerBigData/SurenRepo/blob/master/colorSparAE/stlAEcolorTester.py).
 
-# Results
+## Results
 
 Getting this to work was pretty hard, but finally, i found that a lambda of 0.003, rho of 0.035, and beta of 5 works well. I was going to include a picture of the whitening before and after, but the images turned out not so great due to the different mean pixel values.
 
