@@ -4,7 +4,7 @@ the accompanying github folder can be found [here](https://github.com/SummerBigD
 
 ## Overview
 
-The goal of this exercise is to identify planes, cats, dogs, and cars using a convolutional neural network. Each image is a 64 x 64 x 3 RGB image with 12288 float values of data. The convolutional process maps it to a 400 x 3 x 3 image with float values of data. From here. we pass it through a neural network with a softmax classifier to categorize it into the four choices.
+The goal of this exercise is to identify planes, cats, dogs, and cars using a convolutional neural network. Each image is a 64 x 64 x 3 RGB image with 12288 float values of data. The convolutional process maps it to a 400 x 3 x 3 image with 3600 float values of data. From here. we pass it through a neural network with a softmax classifier to categorize it into the four choices.
 
 The challenge here was in writing the convolution code as well as writing a neural network with a logistic hypothesis for a1 to a2 and a softmax hypothesis from a2 to a3. The instructions for this assignment are found [here](http://deeplearning.stanford.edu/wiki/index.php/Exercise:Convolution_and_Pooling).
 
