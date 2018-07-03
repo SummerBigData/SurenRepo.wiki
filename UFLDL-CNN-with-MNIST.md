@@ -41,8 +41,7 @@ I also ran the same code previously used to reconstruct the image using a weight
 
 I convolved the images as described before, by scanning the image in overlapping (but 'valid') patches that are 15 x 15. Each patch is run through the autoencoder's first theta matrix and the results are stored. The output is a 14 x 14 x 100 matrix. We then pool this data down to 7 x 7 x 100 by averaging only the tiling sets of 2 x 2 patches into one pixel.
 
-For the neural network's parameters, I quickly explored the parameter space over hidden layer sizes and lambda values. I found that a hidden layer size of 35 nodes and a lambda of 5*10-5 worked the best, with 96.06%. In this table, I show the averaged performance over all numbers for varying hidden layer sizes, lambdas, and training sizes.
+For the neural network's parameters, I quickly explored the parameter space over hidden layer sizes and lambda values. I found that a hidden layer size of 35 nodes and a lambda of 5*10-5 worked the best, with 96.06%. Once I moved on to the full dataset, I tried small lambda variations around this value and found that lambda = 1e-4 worked best, with 97.31%. In this table, I show the averaged performance over all numbers for varying hidden layer sizes, lambdas, and training sizes.
 
 ![](https://github.com/SummerBigData/SurenRepo/blob/master/digitCNN/results/tableauPercentRes.png)
 
-Once I moved on to the full dataset, I tried small lambda variations around this value and found that lambda = 1e-4 worked best, with 97.31%.
