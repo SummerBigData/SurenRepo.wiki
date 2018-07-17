@@ -104,4 +104,15 @@ We are provided over 8000 images without labels for calculating a kaggle score. 
 
 As we can see, there seems to be an initial dip in the scores, following a rise and another fall. Given that the accuracy is likely around a percent, I think repeated trials would help solidify what is going on here. I do believe this method is at least slightly successful. The other interesting thing here is that the training set's accuracy steadily dipped as more data was given. I think this is because using pseudo-labelled data contaminates the dataset in some irrecoverable way.
 
-The future goal here is to solidify the testing set line with more trials, pick the one that did best, and repeat the process by augmenting again with the reamining dataset. By repeating this process, we are building on our pseudo-label accuracy and 
+The future goal here is to solidify the testing set line with more trials, pick the one that did best, and repeat the process by augmenting again with the remining dataset. By repeating this process, we are building on our pseudo-label accuracy, which improves our training data accuracy.
+
+### Variational Autoencoder
+
+The idea of a Variational autoencoder is to simplify an image down to just a z_mean vector and a z_log_variance vector. This is then sampled into a gaussian distribution (a set of 2-d coordinates called z) and those are passed to the decoder, which expands the set of coordinates back to the original image shape. The code I used to write my code is [here](https://github.com/keras-team/keras/blob/master/examples/variational_autoencoder.py).
+
+By applying the simple NN model in the link, with one hidden layer in both the encoder and decoder, I got this plot of the z_mean vectors. The yellow dots are icebergs and the purple dots are ships.
+![](https://github.com/SummerBigData/SurenRepo/blob/master/iceberg/results/VAElatDim.png)
+Overall, this plot tells us that the simple neural network method used isn't enough for the autoencoder to distinguish the ships from icebergs or make any groups at all.
+
+In the future, the goal is to add convolution and deconvolution layers to the encoder and decoder to help the VAE better understand the data. Hopefully, this will allow the VAE to differentiate between ships and icebergs, which would let us generate ships and icebergs for the CNN to learn.
+
