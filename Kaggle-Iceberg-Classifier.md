@@ -1,3 +1,8 @@
+
+See the updated wiki and folder in the Iceberg repository, [here](https://github.com/SummerBigData/Iceberg/wiki/5.-Variational-Autoencoder)
+
+
+
 # Programming Assignment: Statoil/C-CORE Iceberg Classifier Challenge
 
 The accompanying github folder can be found [here](https://github.com/SummerBigData/SurenRepo/tree/master/iceberg).
